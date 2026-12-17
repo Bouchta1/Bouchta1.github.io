@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08080c">
+<meta name="description" content="عروض و منتجات بأثمنة رخيصة في المغرب 🇲🇦">
+<title>Bouchta · @its_gen_gi</title>
+
+<!-- ══════════════════════════════════════════════════════════════
+     ⚙️  الإعدادات — بدّل من هنا وخلّي الباقي كيفما هو
+
+     هاد الملف وحدو كافي: حطو ف GitHub Pages ولا فأي بلاصة كتخدم HTML
+     وسميه index.html. باش تبدل شي حاجة، بدلها غير فبلوك CONFIG اللي لتحت.
+     ══════════════════════════════════════════════════════════════ -->
+<script>
+const CONFIG = {
+  // الاسم اللي كيبان تحت الصورة
+  name: "Bouchta",
+
+  // اسم الانستغرام
+  handle: "@its_gen_gi",
+
+  // الوصف الصغير
+  bio: "عروض و منتجات بأثمنة رخيصة في المغرب 🇲🇦",
+
+  // الصورة الشخصية: حط اسم الملف (مثلا avatar.jpg) أو لينك كامل كيبدا ب https://
+  // يلا خليتيها خاوية، كيبان حرف B بتدرج بنفسجي
+  avatar: "",
+
+  // اللينكات، بالترتيب اللي بغيتي يبانو بيه
+  links: {
+    // انستغرام
+    instagram: "https://www.instagram.com/its_gen_gi",
+
+    // واتساب — بدّل REPLACE_ME ب https://wa.me/212XXXXXXXXX (بلا + وبلا 0 فالبداية)
+    whatsapp: "REPLACE_ME",
+
+    // صفحة العروض — بدّل REPLACE_ME بلينك الصفحة ديال العروض
+    offers: "REPLACE_ME",
+
+    // تيك توك — بدّل REPLACE_ME بلينك الحساب
+    tiktok: "REPLACE_ME",
+
+    // فيسبوك — بدّل REPLACE_ME بلينك الحساب
+    facebook: "REPLACE_ME"
+  }
+};
+</script>
+
+<style>
+  :root{
+    --bg:#08080c;
+    --ink:#f7f5ff;
+    --ink-2:#a6a1bf;
+    --line:rgba(255,255,255,.09);
+    --card:rgba(255,255,255,.045);
+    --grad:linear-gradient(135deg,#7a2bf5 0%,#c62ac0 55%,#f0447b 100%);
+    --wa:#25d366;
+  }
+
+  *{ box-sizing:border-box; }
+
+  html,body{ margin:0; }
+
+  body{
+    min-height:100dvh;
+    background:
+      radial-gradient(70% 42% at 50% -6%, rgba(122,43,245,.38), transparent 72%),
+      radial-gradient(55% 38% at 100% 102%, rgba(240,68,123,.15), transparent 72%),
+      var(--bg);
+    color:var(--ink);
+    font-family:system-ui, -apple-system, "Segoe UI", Tahoma, "Noto Sans Arabic", "Noto Naskh Arabic", Arial, sans-serif;
+    -webkit-font-smoothing:antialiased;
+    display:flex;
+    justify-content:center;
+    padding:calc(30px + env(safe-area-inset-top)) 20px calc(22px + env(safe-area-inset-bottom));
+  }
+
+  .wrap{
+    width:100%;
+    max-width:430px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:20px;
+  }
+
+  /* ── الصورة الشخصية ───────────────────────────── */
+  .avatar{
+    width:132px;
+    height:132px;
+    padding:3px;
+    border-radius:50%;
+    background:var(--grad);
+    box-shadow:0 20px 44px -20px rgba(198,42,192,.8);
+    flex:0 0 auto;
+  }
+  .avatar__inner{
+    width:100%;
+    height:100%;
+    border-radius:50%;
+    overflow:hidden;
+    background:#141021;
+    display:grid;
+    place-items:center;
+  }
+  .avatar img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+  }
+  .avatar__letter{
+    font-size:46px;
+    font-weight:700;
+    letter-spacing:.02em;
+    background:var(--grad);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    line-height:1;
+    padding-bottom:4px;
+  }
+
+  /* ── الاسم والوصف ─────────────────────────────── */
+  .who{ text-align:center; display:flex; flex-direction:column; gap:6px; }
+  .name{
+    margin:0;
+    font-size:27px;
+    font-weight:800;
+    letter-spacing:-.01em;
+    line-height:1.2;
+  }
+  .handle{
+    font-size:15px;
+    color:#c9a6ff;
+    font-weight:600;
+  }
+  .bio{
+    margin:2px 0 0;
+    font-size:15px;
+    line-height:1.65;
+    color:var(--ink-2);
+    max-width:30ch;
+  }
+
+  /* ── الأزرار ──────────────────────────────────── */
+  .links{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin-top:6px;
+  }
+
+  .btn{
+    position:relative;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    gap:14px;
+    width:100%;
+    min-height:60px;
+    padding:0 18px;
+    border-radius:18px;
+    background:var(--card);
+    border:1px solid var(--line);
+    color:var(--ink);
+    font-family:inherit;
+    font-size:17px;
+    font-weight:600;
+    text-decoration:none;
+    -webkit-tap-highlight-color:transparent;
+    transition:transform .12s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease;
+    will-change:transform;
+  }
+  .btn .ic{
+    flex:0 0 26px;
+    width:26px;
+    height:26px;
+    display:grid;
+    place-items:center;
+    color:#cbb6ff;
+  }
+  .btn .ic svg{ width:24px; height:24px; display:block; }
+  .btn .lbl{ flex:1 1 auto; }
+
+  .btn:hover{ background:rgba(255,255,255,.075); border-color:rgba(255,255,255,.16); }
+
+  .btn.is-pressed{ transform:scale(.965); }
+
+  .btn--primary{
+    background:var(--grad);
+    border-color:transparent;
+    box-shadow:0 16px 34px -16px rgba(198,42,192,.85);
+  }
+  .btn--primary:hover{ background:var(--grad); filter:brightness(1.06); border-color:transparent; }
+  .btn--primary .ic{ color:#fff; }
+
+  .btn--wa{
+    background:rgba(37,211,102,.1);
+    border-color:rgba(37,211,102,.42);
+  }
+  .btn--wa:hover{ background:rgba(37,211,102,.16); border-color:rgba(37,211,102,.6); }
+  .btn--wa .ic{ color:var(--wa); }
+
+  .ripple{
+    position:absolute;
+    border-radius:50%;
+    transform:translate(-50%,-50%) scale(0);
+    background:rgba(255,255,255,.32);
+    pointer-events:none;
+    animation:ripple .55s ease-out forwards;
+  }
+  @keyframes ripple{
+    to{ transform:translate(-50%,-50%) scale(1); opacity:0; }
+  }
+
+  /* ── التذييل ──────────────────────────────────── */
+  .foot{
+    margin-top:12px;
+    font-size:12.5px;
+    color:#6f6a86;
+    text-align:center;
+  }
+
+  /* ── التنبيه الصغير ───────────────────────────── */
+  .toast{
+    position:fixed;
+    right:50%;
+    bottom:calc(24px + env(safe-area-inset-bottom));
+    transform:translate(50%,14px);
+    background:rgba(24,22,34,.96);
+    border:1px solid rgba(255,255,255,.13);
+    color:#efeaff;
+    font-size:14px;
+    padding:11px 18px;
+    border-radius:999px;
+    opacity:0;
+    pointer-events:none;
+    transition:opacity .22s ease, transform .22s ease;
+    box-shadow:0 14px 30px -14px rgba(0,0,0,.9);
+    z-index:9;
+    white-space:nowrap;
+  }
+  .toast.is-on{ opacity:1; transform:translate(50%,0); }
+
+  /* ── الشاشات الصغيرة بزاف ─────────────────────── */
+  @media (max-width:360px){
+    .btn{ font-size:16px; gap:11px; padding:0 14px; min-height:56px; border-radius:16px; }
+    .name{ font-size:25px; }
+    .avatar{ width:116px; height:116px; }
+  }
+
+  /* ── الشاشات الكبيرة ──────────────────────────── */
+  @media (min-width:640px){
+    body{ padding:56px 24px; align-items:flex-start; }
+    .wrap{
+      max-width:440px;
+      padding:36px 30px 30px;
+      border:1px solid var(--line);
+      border-radius:32px;
+      background:rgba(255,255,255,.022);
+      box-shadow:0 40px 90px -50px rgba(0,0,0,.9);
+    }
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    .btn, .toast{ transition:none; }
+    .ripple{ animation:none; }
+  }
+</style>
+</head>
+
+<body>
+  <main class="wrap">
+
+    <!-- الصورة الشخصية -->
+    <div class="avatar">
+      <div class="avatar__inner" id="avatarBox">
+        <span class="avatar__letter" id="avatarLetter">B</span>
+      </div>
+    </div>
+
+    <!-- الاسم والوصف -->
+    <div class="who">
+      <h1 class="name" id="name">Bouchta</h1>
+      <div class="handle" id="handle" dir="ltr">@its_gen_gi</div>
+      <p class="bio" id="bio">عروض و منتجات بأثمنة رخيصة في المغرب 🇲🇦</p>
+    </div>
+
+    <!-- الأزرار -->
+    <nav class="links" aria-label="اللينكات">
+
+      <a class="btn" data-link="instagram" href="#" rel="me">
+        <span class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="5.2"/>
+            <circle cx="12" cy="12" r="4.1"/>
+            <circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/>
+          </svg>
+        </span>
+        <span class="lbl">تابعني على انستغرام</span>
+      </a>
+
+      <a class="btn btn--wa" data-link="whatsapp" href="#">
+        <span class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2.05A9.9 9.9 0 0 0 2.1 11.95c0 1.75.46 3.46 1.33 4.96L2 22l5.22-1.37a9.9 9.9 0 0 0 4.78 1.22h.01a9.9 9.9 0 0 0 9.9-9.9A9.9 9.9 0 0 0 12 2.05Zm0 18.1a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.1.81.83-3.03-.19-.31a8.2 8.2 0 1 1 6.95 3.86Zm4.5-6.14c-.25-.13-1.47-.72-1.7-.8-.23-.09-.4-.13-.56.12-.17.25-.65.8-.8.97-.14.16-.29.19-.54.06a6.7 6.7 0 0 1-1.97-1.22 7.4 7.4 0 0 1-1.36-1.7c-.14-.25-.02-.39.11-.51.11-.11.25-.29.38-.44.13-.14.17-.25.25-.41.09-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.42.06-.64.31-.22.25-.85.83-.85 2.02 0 1.19.87 2.34.99 2.5.12.17 1.7 2.6 4.12 3.65.58.25 1.03.4 1.38.51.58.19 1.11.16 1.53.1.46-.07 1.47-.6 1.68-1.19.21-.58.21-1.08.15-1.19-.06-.1-.23-.17-.48-.29Z"/>
+          </svg>
+        </span>
+        <span class="lbl">تواصل معايا في واتساب</span>
+      </a>
+
+      <a class="btn btn--primary" data-link="offers" href="#">
+        <span class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2c3 4.5 6 6.6 6 11a6 6 0 0 1-12 0c0-2.6 1.3-4.3 2.6-5.6.3 1.2.9 2 1.7 2.5C10.6 7.3 11 4.6 12 2Z"/>
+          </svg>
+        </span>
+        <span class="lbl">شوف أحسن العروض دابا</span>
+      </a>
+
+      <a class="btn" data-link="tiktok" href="#">
+        <span class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16.75 2.5h-2.9v12.32a2.55 2.55 0 1 1-1.87-2.46V9.4a5.55 5.55 0 1 0 4.77 5.49V8.66a5.4 5.4 0 0 0 3.25 1.08V6.83a3.35 3.35 0 0 1-3.25-3.33V2.5Z"/>
+          </svg>
+        </span>
+        <span class="lbl">تيك توك ديالي</span>
+      </a>
+
+      <a class="btn" data-link="facebook" href="#">
+        <span class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M13.6 22v-8.2h2.75l.41-3.19H13.6V8.57c0-.92.26-1.55 1.58-1.55h1.69V4.17c-.29-.04-1.3-.13-2.47-.13-2.45 0-4.12 1.49-4.12 4.24v2.33H7.5v3.19h2.78V22h3.32Z"/>
+          </svg>
+        </span>
+        <span class="lbl">فيسبوك ديالي</span>
+      </a>
+
+    </nav>
+
+    <div class="foot">Made with love in Morocco</div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var placeholder = "REPLACE_ME";
+
+  /* الاسم والوصف */
+  document.getElementById("name").textContent = CONFIG.name;
+  document.getElementById("handle").textContent = CONFIG.handle;
+  document.getElementById("bio").textContent = CONFIG.bio;
+  document.title = CONFIG.name + " · " + CONFIG.handle;
+
+  /* الصورة الشخصية: واش كاينة ولا لا */
+  var box = document.getElementById("avatarBox");
+  if (CONFIG.avatar) {
+    var img = new Image();
+    img.alt = CONFIG.name;
+    img.onload = function () {
+      box.innerHTML = "";
+      box.appendChild(img);
+    };
+    img.onerror = function () { /* كيبقى الحرف */ };
+    img.src = CONFIG.avatar;
+  }
+
+  /* اللينكات */
+  var toast = document.getElementById("toast");
+  var toastTimer;
+
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add("is-on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove("is-on"); }, 2200);
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll("[data-link]"), function (btn) {
+    var key = btn.getAttribute("data-link");
+    var url = (CONFIG.links || {})[key];
+    var empty = !url || url === placeholder;
+
+    btn.href = empty ? "#" : url;
+    if (!empty && /^https?:/i.test(url)) {
+      btn.target = "_blank";
+      btn.rel = "noopener";
+    }
+
+    if (empty) {
+      btn.addEventListener("click", function (e) {
+        e.preventDefault();
+        showToast("هاد اللينك مازال ما تعمرش فالإعدادات");
+      });
+    }
+
+    /* حركة صغيرة ملي كتكليكي */
+    btn.addEventListener("pointerdown", function (e) {
+      btn.classList.add("is-pressed");
+      var rect = btn.getBoundingClientRect();
+      var size = Math.max(rect.width, rect.height) * 2;
+      var dot = document.createElement("span");
+      dot.className = "ripple";
+      dot.style.width = dot.style.height = size + "px";
+      dot.style.left = (e.clientX - rect.left) + "px";
+      dot.style.top = (e.clientY - rect.top) + "px";
+      btn.appendChild(dot);
+      dot.addEventListener("animationend", function () { dot.remove(); });
+    });
+    ["pointerup", "pointercancel", "pointerleave"].forEach(function (ev) {
+      btn.addEventListener(ev, function () { btn.classList.remove("is-pressed"); });
+    });
+  });
+})();
+</script>
+</body>
+</html>
